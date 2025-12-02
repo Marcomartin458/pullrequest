@@ -11,5 +11,11 @@ public class Personaje {
     public static void main(String[] args) {
         Personaje jugador = new Personaje("Trevor", 500);
         jugador.mostrarInfo();
+
+    }
+    public void gastarDinero () {
+        int dineroGastado=150;
+        dinero -= dineroGastado;
+        System.out.println(nom + " ha gastado: " + dineroGastado+ "$."+ " en ropita");
     }
 }
